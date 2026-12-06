@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-        ],
-    },
+            'photo_input = travel_photo_analyzer.photo_input_node:main',
+    ],
+},
 )
