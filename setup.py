@@ -15,8 +15,8 @@ setup(
     zip_safe=True,
     maintainer='owtr',
     maintainer_email='xtend329@gmail.com',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    description='A ROS 2 package for analyzing travel photo categories',
+    license='MIT',
     extras_require={
         'test': [
             'pytest',
