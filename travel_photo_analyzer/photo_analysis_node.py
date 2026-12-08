@@ -85,6 +85,8 @@ class PhotoAnalysisNode(Node):
         response.success = True
         response.message = '\n'.join(lines)
 
+        self.get_logger().info('\n' + response.message)
+
         return response
 
 

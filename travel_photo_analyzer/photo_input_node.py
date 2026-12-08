@@ -17,9 +17,28 @@ class PhotoInputNode(Node):
         self.get_logger().info('Photo Input Node started')
 
     def input_photo(self):
-        category = input(
-            '写真のジャンルを入力してください: '
-        )
+        allowed_categories = [
+            'landscape',
+            'food',
+            'architecture',
+            'people',
+            'vehicle',
+            'other'
+        ]
+
+        while True:
+            category = input(
+                '写真のジャンルを入力してください: '
+            ).strip().lower()
+
+            if category in allowed_categories:
+                break
+
+            print(
+                '入力が正しくありません。'
+                '以下から選んでください。'
+            )
+            print(', '.join(allowed_categories))
 
         msg = String()
         msg.data = category
@@ -29,7 +48,6 @@ class PhotoInputNode(Node):
         self.get_logger().info(
             f'Published: {category}'
         )
-
 
 def main(args=None):
     rclpy.init(args=args)
