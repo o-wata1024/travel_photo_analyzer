@@ -54,28 +54,29 @@ class PhotoAnalysisNode(Node):
             response.message = 'まだ写真データがありません。'
             return response
 
-        result = '写真ジャンルの分析結果\n'
-        result += f'合計枚数: {total}枚\n\n'
 
-        for category, count in self.photo_counts.items():
-            percentage = count / total * 100
-            result += (
-                f'{category}: {count}枚 '
-                f'({percentage:.1f}%)\n'
+	lines = [
+    	    '写真ジャンルの分析結果',
+            f'合計枚数: {total}枚',
+    	    ''
+	    ]
+
+	for category, count in self.photo_counts.items():
+    	    percentage = count / total * 100
+    	    lines.append(
+                f'{category}: {count}枚 ({percentage:.1f}%)'
             )
 
-        most_common = max(
-            self.photo_counts,
-            key=self.photo_counts.get
-        )
+	lines.extend([
+    	    '',
+    	    f'最も多いジャンル: {most_common}',
+    	    f'最も少ないジャンル: {least_common}'
+	])
 
-        least_common = min(
-            self.photo_counts,
-            key=self.photo_counts.get
-        )
+response.success = True
+response.message = '\n'.join(lines)
 
-        result += f'\n最も多いジャンル: {most_common}'
-        result += f'\n最も少ないジャンル: {least_common}'
+return response
 
         response.success = True
         response.message = result
