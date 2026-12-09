@@ -70,16 +70,26 @@ class PhotoAnalysisNode(Node):
             ''
         ]
 
+        category_names = {
+            'landscape': '風景',
+    	    'food': '食事',
+    	    'architecture': '建物',
+    	    'people': '人物',
+    	    'vehicle': '乗り物',
+    	    'other': 'その他'
+	    }
+
         for category, count in self.photo_counts.items():
             percentage = count / total * 100
             lines.append(
-                f'{category}: {count}枚 ({percentage:.1f}%)'
+                f'{category_names[category]}: '
+                f'{count}枚 ({percentage:.1f}%)'
             )
 
         lines.extend([
             '',
-            f'最も多いジャンル: {most_common}',
-            f'最も少ないジャンル: {least_common}'
+            f'最も多いジャンル: {category_names[most_common]}',
+            f'最も少ないジャンル: {category_names[least_common]}'
         ])
 
         response.success = True
