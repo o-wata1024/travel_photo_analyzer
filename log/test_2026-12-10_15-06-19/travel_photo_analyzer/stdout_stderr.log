@@ -1,0 +1,20 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: build/travel_photo_analyzer/.pytest_cache
+rootdir: /home/owtr/ros2_ws/src/travel_photo_analyzer
+plugins: launch-testing-3.4.12, launch-testing-ros-0.26.13, ament-lint-0.17.5, ament-flake8-0.17.5, ament-pep257-0.17.5, ament-xmllint-0.17.5, ament-copyright-0.17.5, colcon-core-0.21.3, cov-4.1.0
+[1mcollecting ... [0m[1m
+collected 7 items                                                              [0m
+
+test/test_copyright.py [33ms[0m[32m                                                 [ 14%][0m
+test/test_flake8.py [32m.[0m[33m                                                    [ 28%][0m
+test/test_pep257.py [32m.[0m[33m                                                    [ 42%][0m
+test/test_photo_analysis.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[33m                                         [100%][0m
+
+- generated xml file: /home/owtr/ros2_ws/src/travel_photo_analyzer/build/travel_photo_analyzer/pytest.xml -
+[33m=============================== warnings summary ===============================[0m
+test/test_flake8.py: 22 warnings
+  Warning: This process (pid=1181) is multi-threaded, use of fork() may lead to deadlocks in the child.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[33m================== [32m6 passed[0m, [33m[1m1 skipped[0m, [33m[1m22 warnings[0m[33m in 0.84s[0m[33m ===================[0m

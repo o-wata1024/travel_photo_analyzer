@@ -1,0 +1,22 @@
+[0.249s] Invoking command in '/home/owtr/ros2_ws/src/travel_photo_analyzer': PYTEST_ADDOPTS=--tb=short --junit-xml=/home/owtr/ros2_ws/src/travel_photo_analyzer/build/travel_photo_analyzer/pytest.xml --junit-prefix=travel_photo_analyzer -o cache_dir=/home/owtr/ros2_ws/src/travel_photo_analyzer/build/travel_photo_analyzer/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest
+[0.595s] [1m============================= test session starts ==============================[0m
+[0.595s] platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+[0.600s] cachedir: build/travel_photo_analyzer/.pytest_cache
+[0.600s] rootdir: /home/owtr/ros2_ws/src/travel_photo_analyzer
+[0.600s] plugins: launch-testing-3.4.12, launch-testing-ros-0.26.13, ament-lint-0.17.5, ament-flake8-0.17.5, ament-pep257-0.17.5, ament-xmllint-0.17.5, ament-copyright-0.17.5, colcon-core-0.21.3, cov-4.1.0
+[1.008s] [1mcollecting ... [0m[1m
+[1.008s] collected 7 items                                                              [0m
+[1.009s] 
+[1.014s] test/test_copyright.py [33ms[0m[32m                                                 [ 14%][0m
+[1.258s] test/test_flake8.py [32m.[0m[33m                                                    [ 28%][0m
+[1.285s] test/test_pep257.py [32m.[0m[33m                                                    [ 42%][0m
+[1.429s] test/test_photo_analysis.py [32m.[0m[32m.[0m[32m.[0m[32m.[0m[33m                                         [100%][0m
+[1.429s] 
+[1.429s] - generated xml file: /home/owtr/ros2_ws/src/travel_photo_analyzer/build/travel_photo_analyzer/pytest.xml -
+[1.430s] [33m=============================== warnings summary ===============================[0m
+[1.430s] test/test_flake8.py: 22 warnings
+[1.430s]   Warning: This process (pid=1181) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[1.430s] 
+[1.430s] -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[1.430s] [33m================== [32m6 passed[0m, [33m[1m1 skipped[0m, [33m[1m22 warnings[0m[33m in 0.84s[0m[33m ===================[0m
+[1.677s] Invoked command in '/home/owtr/ros2_ws/src/travel_photo_analyzer' returned '0': PYTEST_ADDOPTS=--tb=short --junit-xml=/home/owtr/ros2_ws/src/travel_photo_analyzer/build/travel_photo_analyzer/pytest.xml --junit-prefix=travel_photo_analyzer -o cache_dir=/home/owtr/ros2_ws/src/travel_photo_analyzer/build/travel_photo_analyzer/.pytest_cache PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -m pytest
