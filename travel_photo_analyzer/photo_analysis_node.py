@@ -72,12 +72,12 @@ class PhotoAnalysisNode(Node):
 
         category_names = {
             'landscape': '風景',
-    	    'food': '食事',
-    	    'architecture': '建物',
-    	    'people': '人物',
-    	    'vehicle': '乗り物',
-    	    'other': 'その他'
-	    }
+            'food': '食事',
+            'architecture': '建物',
+            'people': '人物',
+            'vehicle': '乗り物',
+            'other': 'その他'
+            }
 
         for category, count in self.photo_counts.items():
             percentage = count / total * 100

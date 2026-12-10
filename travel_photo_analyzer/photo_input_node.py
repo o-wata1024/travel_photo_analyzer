@@ -49,6 +49,7 @@ class PhotoInputNode(Node):
             f'Published: {category}'
         )
 
+
 def main(args=None):
     rclpy.init(args=args)
 
