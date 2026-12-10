@@ -22,10 +22,11 @@ setup(
             'pytest',
         ],
     },
+
     entry_points={
         'console_scripts': [
             'photo_input = travel_photo_analyzer.photo_input_node:main',
             'photo_analysis = travel_photo_analyzer.photo_analysis_node:main',
-    ],
-},
+        ],
+    },
 )
