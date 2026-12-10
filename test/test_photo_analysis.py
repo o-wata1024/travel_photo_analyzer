@@ -21,7 +21,7 @@ def node():
 
 
 def test_category_callback(node):
-    """正常なジャンルを受信できるか確認する。"""
+    """正常なジャンルを受信できるか確認する."""
     msg = String()
     msg.data = 'food'
 
@@ -31,7 +31,7 @@ def test_category_callback(node):
 
 
 def test_unknown_category(node):
-    """不明なジャンルを受信しても集計されないか確認する。"""
+    """不明なジャンルを受信しても集計されないか確認する."""
     msg = String()
     msg.data = 'unknown'
 
@@ -41,7 +41,7 @@ def test_unknown_category(node):
 
 
 def test_analyze_empty(node):
-    """写真データがない場合の処理を確認する。"""
+    """写真データがない場合の処理を確認する."""
     request = Trigger.Request()
     response = Trigger.Response()
 
@@ -52,7 +52,7 @@ def test_analyze_empty(node):
 
 
 def test_analyze_photos(node):
-    """写真の枚数と分析結果が正しく表示されるか確認する。"""
+    """写真の枚数と分析結果が正しく表示されるか確認する."""
     node.photo_counts['landscape'] = 2
     node.photo_counts['food'] = 1
 
