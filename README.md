@@ -31,6 +31,8 @@
 
 ## 使用方法
 
+ターミナルは3つ使用します。
+
 ### 1.ビルド
 ``` 
 cd ~/ros2_ws
@@ -56,3 +58,18 @@ ros2 run travel_photo_analyzer photo_input
 source ~/ros2_ws/install/setup.bash
 ros2 service call /analyze_photos std_srvs/srv/Trigger "{}"
 ```
+
+## テスト方法
+```
+cd ~/ros2_ws
+colcon test --packages-select travel_photo_analyzer
+colcon test-result --verbose
+```
+
+## 使用しているROS 2の機能
+- Publisher
+- Subscriber
+- Service
+
+## ライセンス
+MIT License
