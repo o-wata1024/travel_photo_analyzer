@@ -37,3 +37,22 @@ cd ~/ros2_ws
 colcon build
 source install/setup.bash
 ```
+
+### 2.分析ノードの起動
+```
+ros2 run travel_photo_analyzer photo_analyzer
+```
+
+### 3.入力ノードの起動
+別のターミナルで起動します。
+```
+source ~/ros2_ws/install/setup.bash
+ros2 run travel_photo_analyzer photo_input
+```
+
+### 4.分析結果の表示
+別のターミナルで起動します。
+```
+source ~/ros2_ws/install/setup.bash
+ros2 service call /analyze_photos std_srvs/srv/Trigger "{}"
+```
