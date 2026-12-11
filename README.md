@@ -28,3 +28,15 @@
 - vehicle : 乗り物
 
 - other : その他
+
+## 使用方法
+
+### 1.ビルド
+``` 
+cd ~/ros2_ws
+
+colcon build
+
+source install/setup.bash
+
+```
