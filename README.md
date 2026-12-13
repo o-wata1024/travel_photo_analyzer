@@ -33,7 +33,7 @@ source install/setup.bash
 
 ### 2.分析ノードの起動
 ```
-ros2 run travel_photo_analyzer photo_analyzer
+ros2 run travel_photo_analyzer photo_analysis
 ```
 
 ### 3.入力ノードの起動
