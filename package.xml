@@ -3,7 +3,7 @@
 <package format="3">
   <name>travel_photo_analyzer</name>
   <version>0.0.0</version>
-  <description>A ROS 2 package for analyzing travel photo categories.
+  <description>A ROS 2 package for analyzing travel photo categories.</description>
   <maintainer email="xtend329@gmail.com">owtr</maintainer>
   <license>MIT</license>
 
