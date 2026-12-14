@@ -8,7 +8,7 @@
 ## 動作環境
 - Ubuntu
 - ROS 2 Jazzy
-- Python3
+- Python 3
 - pytest
 
 ## 写真ジャンル
@@ -20,6 +20,13 @@
 - vehicle : 乗り物
 - other : その他
 
+## 機能
+- 写真ジャンルの入力
+- 入力されたジャンルのチェック
+- ROS 2トピックによるデータ送信
+- ジャンル別の撮影枚数・割合の集計
+- 最も多いジャンル、最も少ないジャンルの表示
+
 ## 使用方法
 
 ターミナルは3つ使用します。
@@ -27,7 +34,7 @@
 ### 1.ビルド
 ``` 
 cd ~/ros2_ws
-colcon build
+colcon build --packages-select travel_photo_analyzer
 source install/setup.bash
 ```
 
@@ -42,6 +49,7 @@ ros2 run travel_photo_analyzer photo_analysis
 source ~/ros2_ws/install/setup.bash
 ros2 run travel_photo_analyzer photo_input
 ```
+表示された入力欄に写真のジャンルを入力します。
 
 ### 4.分析結果の表示
 別のターミナルで起動します。
@@ -49,6 +57,7 @@ ros2 run travel_photo_analyzer photo_input
 source ~/ros2_ws/install/setup.bash
 ros2 service call /analyze_photos std_srvs/srv/Trigger "{}"
 ```
+入力された写真の合計枚数、ジャンル別の枚数・割合、最も多いジャンルと最も少ないジャンルなどが表示されます。
 
 ## テスト方法
 ```
