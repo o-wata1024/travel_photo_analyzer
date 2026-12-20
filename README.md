@@ -73,7 +73,7 @@ colcon test-result --verbose
 
 ## ノードと通信内容
 ### photo_input_node
-- 機能        ：写真のジャンルを入力し、ROS 2トピックで送信する。
+-         機能：写真のジャンルを入力し、ROS 2トピックで送信する。
 - パブリッシュ：/photo_category
 - メッセージ型：std_msgs/msg/String
 
