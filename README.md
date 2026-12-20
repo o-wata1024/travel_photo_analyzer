@@ -13,12 +13,12 @@
 
 ## 写真ジャンル
 以下の6種類のジャンルに分類します。
-- landscape　　 ：風景
+- landscape　　　：風景
 - food　　　　　：食事
 - architecture　　：建物
 - people　　　　：人物
 - vehicle　　　　：乗り物
-- other　　　　 ：その他
+- other　　　　　：その他
 
 ## 機能
 - 写真ジャンルの入力
@@ -45,9 +45,7 @@ $ source install/setup.bash
 ### 2. 分析ノードの起動
 ターミナルで以下のコマンドを実行してください。
 
-`bash
-$ ros2 run travel_photo_analyzer photo_analysis
-`
+`$ ros2 run travel_photo_analyzer photo_analysis`
 
 ### 3. 入力ノードの起動
 別のターミナルを開き、以下のコマンドを実行してください。
