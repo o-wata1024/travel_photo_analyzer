@@ -16,13 +16,18 @@
 
 ## インストール方法
 ROS 2のワークスペースで以下のコマンドを実行してGitHubからパッケージを取得してください。
-`$ git clone https://github.com/o-wata1024/travel_photo_analyzer.git`
+```bash
+$ mkdir -p ~/ros2_ws/src
+$ cd ~/ros2_ws/src
+$ git clone https://github.com/o-wata1024/travel_photo_analyzer.git
+```
 
 ## ビルド方法
 ROS 2 Jazzyがインストールされている環境で以下のコマンドを実行してください。
 
 ```bash
 $ cd ~/ros2_ws
+$ source /opt/ros/jazzy/setup.bash
 $ colcon build --packages-select travel_photo_analyzer
 $ source install/setup.bash
 ```
@@ -55,7 +60,6 @@ $ source install/setup.bash
 
 ```bash
 $ source ~/ros2_ws/install/setup.bash
-$ ros2 run travel_photo_analyzer photo_analysis
 $ ros2 run travel_photo_analyzer photo_analysis
 ```
 
