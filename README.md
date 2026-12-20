@@ -13,12 +13,12 @@
 
 ## 写真ジャンル
 以下の6種類のジャンルに分類します。
-- landscape　　　：風景
+- landscape　　 ：風景
 - food　　　　　：食事
-- architecture　：建物
+- architecture　　：建物
 - people　　　　：人物
 - vehicle　　　　：乗り物
-- other　　　　　：その他
+- other　　　　 ：その他
 
 ## 機能
 - 写真ジャンルの入力
@@ -30,6 +30,9 @@
 ## 使用方法
 
 ターミナルは3つ使用します。
+- ターミナル1：分析ノード
+- ターミナル2：入力ノード
+- ターミナル3：分析サービスの呼び出し
 
 ### 1. ビルド
 ターミナルで以下のコマンドを実行してください。
@@ -42,11 +45,13 @@ $ source install/setup.bash
 ### 2. 分析ノードの起動
 ターミナルで以下のコマンドを実行してください。
 
-`$ ros2 run travel_photo_analyzer photo_analysis`
+`bash
+$ ros2 run travel_photo_analyzer photo_analysis
+`
 
 ### 3. 入力ノードの起動
 別のターミナルを開き、以下のコマンドを実行してください。
-```
+```bash
 $ source ~/ros2_ws/install/setup.bash
 $ ros2 run travel_photo_analyzer photo_input
 ```
@@ -54,7 +59,7 @@ $ ros2 run travel_photo_analyzer photo_input
 
 ### 4. 分析結果の表示
 別のターミナルを開き、以下のコマンドを実行してください。
-```
+```bash
 $ source ~/ros2_ws/install/setup.bash
 $ ros2 service call /analyze_photos std_srvs/srv/Trigger "{}"
 ```
@@ -62,7 +67,7 @@ $ ros2 service call /analyze_photos std_srvs/srv/Trigger "{}"
 
 ## テスト方法
 ターミナルで以下のコマンドを実行してください。
-```
+```bash
 $ cd ~/ros2_ws
 $ colcon test --packages-select travel_photo_analyzer
 $ colcon test-result --verbose
