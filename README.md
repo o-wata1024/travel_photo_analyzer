@@ -14,30 +14,14 @@
 - Git
 - pytest（テストを実行する場合）
 
-## インストール方法
-
-### 1. ROS 2ワークスペースの作成
-```bash
-$ mkdir -p ~/ros2_ws/src
-$ cd ~/ros2_ws/src
-```
-
-### 2. GitHubからパッケージを取得
-
-`$ git clone https://github.com/o-wata1024/travel_photo_analyzer.git`
-
-### 3. パッケージのビルド
+## ビルド方法
+ROS 2 Jazzyがインストールされている環境で以下のコマンドを実行してください。
 
 ```bash
 $ cd ~/ros2_ws
-$ source /opt/ros/jazzy/setup.bash
 $ colcon build --packages-select travel_photo_analyzer
+$ source install/setup.bash
 ```
-
-### 4. 環境設定
-`$ source ~/ros2_ws/install/setup.bash`
-
-これでインストールは完了です。
 
 ## 写真ジャンル
 以下の6種類のジャンルに分類します。
