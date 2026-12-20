@@ -86,3 +86,8 @@ $ colcon test-result --verbose
 
 ## ライセンス
 MIT License
+
+## 謝辞・参考
+本パッケージの作成にはROS 2のament_pythonパッケージテンプレートを参考にしています。
+
+テストにはROS 2のament_flake8、ament_pep257、ament_copyrightを使用しています。
