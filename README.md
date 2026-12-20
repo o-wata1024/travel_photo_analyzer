@@ -96,3 +96,5 @@ MIT License
 本パッケージの作成にはROS 2のament_pythonパッケージテンプレートを参考にしています。
 
 テストにはROS 2のament_flake8、ament_pep257、ament_copyrightを使用しています。
+
+また、ROS 2のテンプレートから生成されたテストファイルには、元の著作権表示およびApache License 2.0のライセンス表記を保持しています。
