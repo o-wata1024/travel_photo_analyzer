@@ -5,11 +5,37 @@
 
 写真のジャンルを入力すると、ジャンル別の枚数や割合を集計し、分析結果を表示します。
 
-## 動作環境
+## 前提条件
+本パッケージを使用するには、以下の環境が必要です。
 - Ubuntu
 - ROS 2 Jazzy
 - Python 3
 - pytest
+
+## インストール方法
+
+### 1. ROS 2ワークスペースの作成
+```bash
+$ mkdir -p ~/ros2_ws/src
+$ cd ~/ros2_ws/src
+```
+
+### 2. GitHubからパッケージを取得
+
+`$ git clone https://github.com/o-wata1024/travel_photo_analyzer.git`
+
+### 3. パッケージのビルド
+
+```bash
+$ cd ~/ros2_ws
+$ source /opt/ros/jazzy/setup.bash
+$ colcon build --packages-select travel_photo_analyzer
+```
+
+### 4. 環境設定
+`$ source ~/ros2_ws/install/setup.bash`
+
+これでインストールは完了です。
 
 ## 写真ジャンル
 以下の6種類のジャンルに分類します。
