@@ -13,12 +13,12 @@
 
 ## 写真ジャンル
 以下の6種類のジャンルに分類します。
-- landscape　 ：風景
-- food　　　　：食事
-- architecture：建物
-- people　　　：人物
-- vehicle　　 ：乗り物
-- other　　　 ：その他
+- landscape　　　：風景
+- food　　　　　：食事
+- architecture　：建物
+- people　　　　：人物
+- vehicle　　　　：乗り物
+- other　　　　　：その他
 
 ## 機能
 - 写真ジャンルの入力
@@ -33,7 +33,7 @@
 
 ### 1. ビルド
 ターミナルで以下のコマンドを実行してください。
-``` 
+```bash 
 $ cd ~/ros2_ws
 $ colcon build --packages-select travel_photo_analyzer
 $ source install/setup.bash
