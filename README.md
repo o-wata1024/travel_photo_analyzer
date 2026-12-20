@@ -32,6 +32,7 @@
 ターミナルは3つ使用します。
 
 ### 1. ビルド
+ターミナルで以下のコマンドを実行してください。
 ``` 
 $ cd ~/ros2_ws
 $ colcon build --packages-select travel_photo_analyzer
@@ -39,12 +40,13 @@ $ source install/setup.bash
 ```
 
 ### 2. 分析ノードの起動
+ターミナルで以下のコマンドを実行してください。
 ```
 $ ros2 run travel_photo_analyzer photo_analysis
 ```
 
 ### 3. 入力ノードの起動
-別のターミナルで起動します。
+別のターミナルで起動し、以下のコマンドを実行してください。
 ```
 $ source ~/ros2_ws/install/setup.bash
 $ ros2 run travel_photo_analyzer photo_input
@@ -52,7 +54,7 @@ $ ros2 run travel_photo_analyzer photo_input
 表示された入力欄に写真のジャンルを入力します。
 
 ### 4. 分析結果の表示
-別のターミナルで起動します。
+別のターミナルで起動し、以下のコマンドを実行してください。
 ```
 $ source ~/ros2_ws/install/setup.bash
 $ ros2 service call /analyze_photos std_srvs/srv/Trigger "{}"
@@ -60,6 +62,7 @@ $ ros2 service call /analyze_photos std_srvs/srv/Trigger "{}"
 入力された写真の合計枚数、ジャンル別の枚数・割合、最も多いジャンルと最も少ないジャンルなどが表示されます。
 
 ## テスト方法
+ターミナルで以下のコマンドを実行してください。
 ```
 $ cd ~/ros2_ws
 $ colcon test --packages-select travel_photo_analyzer
