@@ -46,7 +46,7 @@ $ ros2 run travel_photo_analyzer photo_analysis
 ```
 
 ### 3. 入力ノードの起動
-別のターミナルで起動し、以下のコマンドを実行してください。
+別のターミナルを開き、以下のコマンドを実行してください。
 ```
 $ source ~/ros2_ws/install/setup.bash
 $ ros2 run travel_photo_analyzer photo_input
@@ -54,7 +54,7 @@ $ ros2 run travel_photo_analyzer photo_input
 表示された入力欄に写真のジャンルを入力します。
 
 ### 4. 分析結果の表示
-別のターミナルで起動し、以下のコマンドを実行してください。
+別のターミナルを開き、以下のコマンドを実行してください。
 ```
 $ source ~/ros2_ws/install/setup.bash
 $ ros2 service call /analyze_photos std_srvs/srv/Trigger "{}"
