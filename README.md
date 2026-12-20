@@ -14,6 +14,10 @@
 - Git
 - pytest（テストを実行する場合）
 
+## インストール方法
+ROS 2のワークスペースで以下のコマンドを実行してGitHubからパッケージを取得してください。
+`$ git clone https://github.com/o-wata1024/travel_photo_analyzer.git`
+
 ## ビルド方法
 ROS 2 Jazzyがインストールされている環境で以下のコマンドを実行してください。
 
@@ -46,16 +50,8 @@ $ source install/setup.bash
 - ターミナル2：入力ノード
 - ターミナル3：分析サービスの呼び出し
 
-### 1. ビルド
-ターミナルで以下のコマンドを実行してください。
-```bash 
-$ cd ~/ros2_ws
-$ colcon build --packages-select travel_photo_analyzer
-$ source install/setup.bash
-```
-
-### 2. 分析ノードの起動
-ターミナルで以下のコマンドを実行してください。
+### 1. 分析ノードの起動
+ターミナル1で以下のコマンドを実行してください。
 
 ```bash
 $ source ~/ros2_ws/install/setup.bash
@@ -63,16 +59,16 @@ $ ros2 run travel_photo_analyzer photo_analysis
 $ ros2 run travel_photo_analyzer photo_analysis
 ```
 
-### 3. 入力ノードの起動
-別のターミナルを開き、以下のコマンドを実行してください。
+### 2. 入力ノードの起動
+ターミナル2を開き、以下のコマンドを実行してください。
 ```bash
 $ source ~/ros2_ws/install/setup.bash
 $ ros2 run travel_photo_analyzer photo_input
 ```
 表示された入力欄に写真のジャンルを入力します。
 
-### 4. 分析結果の表示
-別のターミナルを開き、以下のコマンドを実行してください。
+### 3. 分析結果の表示
+ターミナル3を開き、以下のコマンドを実行してください。
 ```bash
 $ source ~/ros2_ws/install/setup.bash
 $ ros2 service call /analyze_photos std_srvs/srv/Trigger "{}"
