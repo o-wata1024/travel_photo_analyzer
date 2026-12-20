@@ -73,16 +73,16 @@ colcon test-result --verbose
 
 ## ノードと通信内容
 ### photo_input_node
--         機能：写真のジャンルを入力し、ROS 2トピックで送信する。
+- 機能　　　　：写真のジャンルを入力し、ROS 2トピックで送信する。
 - パブリッシュ：/photo_category
 - メッセージ型：std_msgs/msg/String
 
 ### photo_analysis_node
-- 機能          ：写真ジャンルを受信して集計し、分析結果を返す。
+- 機能　　　　　：写真ジャンルを受信して集計し、分析結果を返す。
 - サブスクライブ：/photo_category
-- メッセージ型  ：std_msgs/msg/String
-- サービス      ：/analyze_photos
-- サービス型    ：std_srvs/srv/Trigger
+- メッセージ型　：std_msgs/msg/String
+- サービス　　　：/analyze_photos
+- サービス型　　：std_srvs/srv/Trigger
 
 ## ライセンス
 MIT License
