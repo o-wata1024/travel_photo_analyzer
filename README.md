@@ -97,6 +97,7 @@ $ colcon test-result --verbose
 - 機能　　　　：写真のジャンルを入力し、ROS 2トピックで送信する。
 - パブリッシュ：/photo_category
 - メッセージ型：std_msgs/msg/String
+- 送信内容　　：写真のジャンル（landscape、foodなど）
 
 ### photo_analysis_node
 - 機能　　　　　：写真ジャンルを受信して集計し、分析結果を返す。
