@@ -1,3 +1,6 @@
+# Copyright (c) 2026 owtr
+# SPDX-License-Identifier: MIT
+
 from setuptools import find_packages, setup
 
 package_name = 'travel_photo_analyzer'

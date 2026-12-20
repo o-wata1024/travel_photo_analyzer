@@ -1,3 +1,6 @@
+# Copyright (c) 2026 owtr
+# SPDX-License-Identifier: MIT
+
 import rclpy
 from rclpy.node import Node
 from std_msgs.msg import String
