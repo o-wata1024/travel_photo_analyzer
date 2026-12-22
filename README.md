@@ -1,7 +1,5 @@
 # travel_photo_analyzer
 
-# travel_photo_analyzer
-
 [![ROS 2 CI](https://github.com/o-wata1024/travel_photo_analyzer/actions/workflows/ros2-ci.yml/badge.svg?branch=main)](https://github.com/o-wata1024/travel_photo_analyzer/actions/workflows/ros2-ci.yml)
 
 ## 概要
